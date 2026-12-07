@@ -1,3 +1,5 @@
+![cover](docs/cover.png)
+
 # ⛓ ChainMind — Supply Chain Intelligence Engine
 
 A GraphRAG-powered supply chain platform. Supply chain data (suppliers,
